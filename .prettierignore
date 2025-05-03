@@ -1,0 +1,14 @@
+# Ignore artifacts:
+build
+coverage
+
+.vscode
+
+eslint.config.mjs
+
+pnpm-lock.yaml
+
+tsconfig.json
+
+package.json
+
