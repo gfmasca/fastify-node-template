@@ -22,11 +22,19 @@
     "eslint-config-prettier": "10.1.2",
     "globals": "16.0.0",
     "husky": "9.1.7",
+    "lint-staged": "15.5.1",
     "prettier": "3.5.3",
     "tsup": "8.4.0",
     "tsx": "4.19.4",
     "typescript": "5.8.3",
     "typescript-eslint": "8.31.1"
+  },
+  "lint-staged": {
+    "*.{js,ts,jsx,tsx}": [
+      "prettier --write",
+      "eslint --fix",
+      "git add"
+    ]
   },
   "dependencies": {
     "fastify": "5.3.2"
