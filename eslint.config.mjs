@@ -16,6 +16,6 @@ export default defineConfig([
     languageOptions: { globals: globals.node },
   },
   tseslint.configs.recommended,
-  globalIgnores(['**/node_modules/', '**/dist/', '**/build/']),
+  globalIgnores(['**/node_modules/', '**/dist/', '**/build/', '**/src/generated/']),
   eslintConfigPrettier,
 ]);

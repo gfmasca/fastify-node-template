@@ -12,3 +12,5 @@ tsconfig.json
 
 package.json
 
+src/generated
+

@@ -137,3 +137,6 @@ dist
 
 # Other
 .DS_Store
+
+# Prisma
+src/generated
