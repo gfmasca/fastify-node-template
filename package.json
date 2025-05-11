@@ -12,7 +12,8 @@
     "format": "prettier --write .",
     "test": "vitest",
     "test:coverage": "vitest run --coverage",
-    "test:run": "vitest run"
+    "test:run": "vitest run",
+    "migrate:dev": "prisma migrate dev"
   },
   "keywords": [],
   "author": "Gabriel Mascarenhas",
